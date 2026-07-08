@@ -1,0 +1,21 @@
+.todos {
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.todos:hover {
+    transform: translateY(-4px);
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.todos {
+    animation: fadeIn .3s ease;
+}
